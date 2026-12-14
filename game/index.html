@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reel Legends — One Day, One Lake, One Legend</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a1a28; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; touch-action: none; box-shadow: 0 0 60px rgba(0,0,0,0.55); }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Reel Legends: a fishing game about stacking luck. Aim anywhere in the water with the mouse, hold Space to charge the cast luck meter and release on Perfect for the best blind-roll odds, tap Space to twitch the bobber, press Space on the bite to set the hook, then keep the fish inside your bar with Space and lean with A and D. The rarity reveal tells you what the roll gave you. Sell each catch with E or release it with Q for bonus luck, buy rods and bobbers to raise your luck stack, fill the Fish Index, and out-earn Vex before 19:00."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
